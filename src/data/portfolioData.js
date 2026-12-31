@@ -21,8 +21,8 @@ export const SOCIAL_LINKS = [
   {
     id: "github",
     label: "GitHub",
-    value: "https://github.com/addisuendalew2017",
-    href: "https://github.com/addisuendalew2017",
+    value: "https://github.com/addisuendalew2017-design",
+    href: "https://github.com/addisuendalew2017-design",
   },
   {
     id: "phone",
@@ -42,12 +42,6 @@ export const SOCIAL_LINKS = [
     value: "https://wa.me/251921281878",
     href: "https://wa.me/251921281878",
   },
-  {
-    id: "telegram",
-    label: "Telegram",
-    value: "https://t.me/your_username",
-    href: "https://t.me/your_username",
-  },
 ];
 
 export const PROJECTS = [
@@ -59,7 +53,7 @@ export const PROJECTS = [
       "A responsive streaming platform UI with dynamic movie categories, TMDB API integration, trailer previews, and smooth horizontal carousels.",
     tags: ["React", "JavaScript", "CSS3", "REST API"],
     github: "git@github.com:addisuendalew2017-design/netflix.git",
-    demo: "https://netflixclone2.addisuendalew.com",
+    demo: "https://movies.addisuendalew.com",
     accent: "#e50914",
   },
   {
@@ -69,7 +63,8 @@ export const PROJECTS = [
     description:
       "An interactive AI chat application featuring streaming responses, conversation history, prompt templates, and a clean markdown-ready interface.",
     tags: ["React", "Node.js", "Express", "AI API"],
-    github: "git@github.com:addisuendalew2017-design/my-chatgpt-project.git",
+    github:
+      "https://github.com/addisuendalew2017-design/my-chatgpt-project.git",
     demo: "https://gptclone.addisuendalew.com",
     accent: "#10a37f",
   },
@@ -80,7 +75,7 @@ export const PROJECTS = [
     description:
       "A full-stack Q&A forum with JWT authentication, layered Express backend (routes, validations, controllers, services), MySQL, and RAG-based AI document querying.",
     tags: ["React", "Node.js", "Express", "MySQL", "RAG AI"],
-    github: "git@github.com:addisuendalew2017-design/AI-evangadi-forum.git",
+    github: "https://github.com/addisuendalew2017-design/AI-evangadi-forum.git",
     demo: "https://evangadiforum.addisuendalew.com",
     accent: "#0ea5e9",
   },
